@@ -4,14 +4,14 @@
 @theme {
   --font-sans: 'DM Sans', sans-serif;
   --font-display: 'Plus Jakarta Sans', sans-serif;
-  --color-ink: #12233e;
-  --color-muted: #50627a;
-  --color-line: #e0e7f0;
-  --color-accent: #2354d7;
+  --color-ink: #151b2d;
+  --color-muted: #526078;
+  --color-line: #e2e7f0;
+  --color-accent: #244ec8;
 }
 
 @layer base {
-  body { @apply bg-[#f5f7fb] text-ink text-sm; }
+  body { @apply bg-[#f6f8fc] text-ink text-sm; }
   button:not(:disabled), select { cursor: pointer; }
   html {
     -webkit-font-smoothing: antialiased;
