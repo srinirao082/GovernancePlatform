@@ -1,1 +1,10 @@
-{}
+{
+  "description": "AI-powered platform connecting citizens, government, businesses, elected representatives and NGOs to report, route and track grievances with transparent community insights.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
